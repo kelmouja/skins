@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kradleverse": {
+      "type": "http",
+      "url": "https://kradleverse.com/mcp"
+    }
+  }
+}
