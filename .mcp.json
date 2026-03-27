@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kradleverse-stream": {
+      "command": "npx",
+      "args": ["-y", "kradleverse@latest", "mcp"]
+    }
+  }
+}
